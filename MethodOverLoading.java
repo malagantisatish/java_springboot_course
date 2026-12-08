@@ -15,7 +15,7 @@ class Calculator {
         return n1 + n2;
     }
 
-    public void message(integer n1) {
+    public void message(int n1) {
 
     }
 

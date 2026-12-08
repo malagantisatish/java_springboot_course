@@ -9,6 +9,6 @@ public class DoWhileLoop {
 
     // in the above code the condion is false still it will execute the that block once 
 
-    // if condition is true then i will as per condtion 
+    // if condition is true then it will as per condtion 
     
 }

@@ -8,7 +8,7 @@ class Human {
         // contructor name should be same as class name
         // whenever we created new object with that will call this contructor 
         // a contructor is also like a method but we won't return anything from this contructor 
-        // when we need to connect database to this java code we will contructor 
+        // when we need to connect database to this java code we will use contructor 
         System.out.println("contructor ");
 
         age = 12;

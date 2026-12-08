@@ -16,7 +16,7 @@ public class StackAndHeap {
         // this is called stack memory
         // every method will have its own stack
         // this is main stack
-        //part fro this we are having heap
+        //part from this we are having heap
     }
 
 }

@@ -8,9 +8,12 @@ public class NeedOfLoops {
         /*
          * while loop
          * do while loop
-         * for loop;-------->we have multiple types of for loops
+         * for loop (mostly used loop);-------->we have multiple types of for loops
          * 
          */
+
+        /*
+        but as per requirement we use another loops as well */
 
         /*
          * if we want to iterate 100 times based on conditons
